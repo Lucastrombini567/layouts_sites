@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CortexEdu transforma dados do ERP educacional em inteligência executiva, análise preditiva e redução de evasão escolar."
+    />
+    <title>CortexEdu | Neural Synapse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="ns-brain-intro">
+    <header class="site-header">
+      <a class="brand" href="#conteudo" aria-label="CortexEdu">
+        <span class="brand-mark">C</span>
+        <span>CortexEdu</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#desafio">Desafio</a>
+        <a href="#metodo">Método</a>
+        <a href="#camadas">Camadas</a>
+        <a href="#jornada">Jornada</a>
+      </nav>
+      <a class="header-cta" href="#contato">Agendar demo</a>
+    </header>
+
+    <div id="brain-spacer" class="brain-spacer" aria-hidden="false">
+      <div class="brain-fixed-layer">
+        <div class="brain-glow" aria-hidden="true"></div>
+        <svg class="brain-svg" viewBox="0 0 420 420" role="img" aria-label="Cérebro tecnológico em rede neural">
+          <defs>
+            <linearGradient id="wireGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#22d3ee" />
+              <stop offset="45%" stop-color="#a855f7" />
+              <stop offset="100%" stop-color="#f472b6" />
+            </linearGradient>
+            <linearGradient id="nodeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#a5f3fc" />
+              <stop offset="100%" stop-color="#f0abfc" />
+            </linearGradient>
+            <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="2.2" result="b" />
+              <feMerge>
+                <feMergeNode in="b" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <g transform="translate(210,210)">
+            <g class="brain-lobes" aria-hidden="true">
+              <path
+                class="brain-outline"
+                d="M 0,-152 C 32,-158 66,-158 98,-144 C 132,-128 156,-102 168,-66 C 178,-28 178,18 168,56 C 156,96 130,124 96,140 C 64,152 30,156 0,150 C -30,156 -64,152 -96,140 C -130,124 -156,96 -168,56 C -178,18 -178,-28 -168,-66 C -156,-102 -132,-128 -98,-144 C -66,-158 -32,-158 0,-152 Z"
+              />
+              <path
+                class="brain-hemi left"
+                d="M 0,-152 C -32,-158 -66,-158 -98,-144 C -132,-128 -156,-102 -168,-66 C -178,-28 -178,18 -168,56 C -156,96 -130,124 -96,140 C -64,152 -30,156 0,150 Z"
+              />
+              <path
+                class="brain-hemi right"
+                d="M 0,-152 L 0,150 C 30,156 64,152 96,140 C 130,124 156,96 168,56 C 178,18 178,-28 168,-66 C 156,-102 132,-128 98,-144 C 66,-158 32,-158 0,-152 Z"
+              />
+              <path
+                class="brain-sulcus"
+                d="M 0,-148 C -6,-122 6,-96 -4,-70 C -12,-44 8,-22 -2,4 C -10,28 6,52 -2,78 C -10,102 8,124 0,148"
+              />
+              <path class="brain-fold" d="M -88,-128 C -62,-138 -36,-130 -22,-108" />
+              <path class="brain-fold" d="M -132,-86 C -102,-100 -72,-92 -50,-66" />
+              <path class="brain-fold" d="M -156,-38 C -124,-50 -92,-40 -68,-16" />
+              <path class="brain-fold" d="M -166,8 C -134,-2 -100,12 -76,36" />
+              <path class="brain-fold" d="M -156,52 C -124,40 -92,52 -70,76" />
+              <path class="brain-fold" d="M -136,94 C -106,80 -76,90 -56,114" />
+              <path class="brain-fold" d="M -98,128 C -72,118 -46,128 -28,140" />
+              <path class="brain-fold" d="M -108,-58 C -86,-70 -64,-60 -50,-42" />
+              <path class="brain-fold" d="M -114,28 C -94,18 -76,28 -62,46" />
+              <path class="brain-fold" d="M -84,72 C -64,62 -46,70 -34,86" />
+              <path class="brain-fold" d="M 88,-128 C 62,-138 36,-130 22,-108" />
+              <path class="brain-fold" d="M 132,-86 C 102,-100 72,-92 50,-66" />
+              <path class="brain-fold" d="M 156,-38 C 124,-50 92,-40 68,-16" />
+              <path class="brain-fold" d="M 166,8 C 134,-2 100,12 76,36" />
+              <path class="brain-fold" d="M 156,52 C 124,40 92,52 70,76" />
+              <path class="brain-fold" d="M 136,94 C 106,80 76,90 56,114" />
+              <path class="brain-fold" d="M 98,128 C 72,118 46,128 28,140" />
+              <path class="brain-fold" d="M 108,-58 C 86,-70 64,-60 50,-42" />
+              <path class="brain-fold" d="M 114,28 C 94,18 76,28 62,46" />
+              <path class="brain-fold" d="M 84,72 C 64,62 46,70 34,86" />
+            </g>
+            <g class="brain-rotate">
+              <!-- Contorno: hemisférios orgânicos (não radial a partir de um ponto) -->
+              <g class="brain-wire" style="--tx: -200px; --ty: -120px; --r: -38deg">
+                <path
+                  fill="none"
+                  stroke="url(#wireGrad)"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  filter="url(#softGlow)"
+                  d="M 2,-88 C -32,-86 -58,-62 -72,-32 C -82,-5 -84,28 -72,54 C -62,76 -38,90 -6,92"
+                />
+              </g>
+              <g class="brain-wire" style="--tx: -160px; --ty: 140px; --r: 28deg">
+                <path
+                  fill="none"
+                  stroke="url(#wireGrad)"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  d="M -6,92 C -28,88 -48,72 -58,48 C -68,22 -66,-8 -56,-36"
+                />
+              </g>
+              <g class="brain-wire" style="--tx: 200px; --ty: -120px; --r: 38deg">
+                <path
+                  fill="none"
+                  stroke="url(#wireGrad)"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  filter="url(#softGlow)"
+                  d="M -2,-88 C 32,-86 58,-62 72,-32 C 82,-5 84,28 72,54 C 62,76 38,90 6,92"
+                />
+              </g>
+              <g class="brain-wire" style="--tx: 160px; --ty: 140px; --r: -28deg">
+                <path
+                  fill="none"
+                  stroke="url(#wireGrad)"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  d="M 6,92 C 28,88 48,72 58,48 C 68,22 66,-8 56,-36"
+                />
+              </g>
+              <g class="brain-wire" style="--tx: 0px; --ty: -220px; --r: 6deg">
+                <path
+                  fill="none"
+                  stroke="url(#wireGrad)"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  opacity="0.85"
+                  d="M 0,-88 L 0,-42"
+                />
+              </g>
+              <g class="brain-wire" style="--tx: 0px; --ty: 200px; --r: -4deg">
+                <path
+                  fill="none"
+                  stroke="url(#wireGrad)"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  opacity="0.7"
+                  d="M 0,78 Q 4,96 0,108"
+                />
+              </g>
+              <!-- Sulcos / divisas internas -->
+              <g class="brain-wire" style="--tx: -120px; --ty: -100px; --r: -22deg">
+                <path fill="none" stroke="url(#wireGrad)" stroke-width="1.3" stroke-linecap="round" opacity="0.55" d="M -8,-58 C -28,-48 -42,-28 -48,2" />
+              </g>
+              <g class="brain-wire" style="--tx: 120px; --ty: -100px; --r: 22deg">
+                <path fill="none" stroke="url(#wireGrad)" stroke-width="1.3" stroke-linecap="round" opacity="0.55" d="M 8,-58 C 28,-48 42,-28 48,2" />
+              </g>
+              <g class="brain-wire" style="--tx: -100px; --ty: 90px; --r: 35deg">
+                <path fill="none" stroke="url(#wireGrad)" stroke-width="1.2" stroke-linecap="round" opacity="0.5" d="M -52,38 Q -36,58 -18,68" />
+              </g>
+              <g class="brain-wire" style="--tx: 100px; --ty: 90px; --r: -35deg">
+                <path fill="none" stroke="url(#wireGrad)" stroke-width="1.2" stroke-linecap="round" opacity="0.5" d="M 52,38 Q 36,58 18,68" />
+              </g>
+              <!-- Rede interna (cordas entre nós) -->
+              <g class="brain-wire" style="--tx: -180px; --ty: -40px; --r: 42deg">
+                <line x1="-58" y1="-18" x2="-28" y2="8" stroke="url(#wireGrad)" stroke-width="1.35" stroke-linecap="round" opacity="0.75" />
+              </g>
+              <g class="brain-wire" style="--tx: -150px; --ty: 30px; --r: 18deg">
+                <line x1="-62" y1="22" x2="-32" y2="-12" stroke="url(#wireGrad)" stroke-width="1.25" stroke-linecap="round" opacity="0.65" />
+              </g>
+              <g class="brain-wire" style="--tx: -140px; --ty: -90px; --r: -25deg">
+                <line x1="-48" y1="-52" x2="-22" y2="-22" stroke="url(#wireGrad)" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
+              </g>
+              <g class="brain-wire" style="--tx: 180px; --ty: -40px; --r: -42deg">
+                <line x1="58" y1="-18" x2="28" y2="8" stroke="url(#wireGrad)" stroke-width="1.35" stroke-linecap="round" opacity="0.75" />
+              </g>
+              <g class="brain-wire" style="--tx: 150px; --ty: 30px; --r: -18deg">
+                <line x1="62" y1="22" x2="32" y2="-12" stroke="url(#wireGrad)" stroke-width="1.25" stroke-linecap="round" opacity="0.65" />
+              </g>
+              <g class="brain-wire" style="--tx: 140px; --ty: -90px; --r: 25deg">
+                <line x1="48" y1="-52" x2="22" y2="-22" stroke="url(#wireGrad)" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
+              </g>
+              <g class="brain-wire" style="--tx: -90px; --ty: 150px; --r: 20deg">
+                <line x1="-40" y1="42" x2="-12" y2="18" stroke="url(#wireGrad)" stroke-width="1.15" stroke-linecap="round" opacity="0.6" />
+              </g>
+              <g class="brain-wire" style="--tx: 90px; --ty: 150px; --r: -20deg">
+                <line x1="40" y1="42" x2="12" y2="18" stroke="url(#wireGrad)" stroke-width="1.15" stroke-linecap="round" opacity="0.6" />
+              </g>
+              <g class="brain-wire" style="--tx: -70px; --ty: -150px; --r: -15deg">
+                <line x1="-32" y1="-62" x2="-8" y2="-38" stroke="url(#wireGrad)" stroke-width="1.2" stroke-linecap="round" opacity="0.62" />
+              </g>
+              <g class="brain-wire" style="--tx: 70px; --ty: -150px; --r: 15deg">
+                <line x1="32" y1="-62" x2="8" y2="-38" stroke="url(#wireGrad)" stroke-width="1.2" stroke-linecap="round" opacity="0.62" />
+              </g>
+              <g class="brain-wire" style="--tx: -40px; --ty: 160px; --r: 8deg">
+                <line x1="-24" y1="58" x2="8" y2="44" stroke="url(#wireGrad)" stroke-width="1.1" stroke-linecap="round" opacity="0.55" />
+              </g>
+              <g class="brain-wire" style="--tx: 40px; --ty: 160px; --r: -8deg">
+                <line x1="24" y1="58" x2="-8" y2="44" stroke="url(#wireGrad)" stroke-width="1.1" stroke-linecap="round" opacity="0.55" />
+              </g>
+              <g class="brain-wire" style="--tx: -220px; --ty: 60px; --r: 48deg">
+                <line x1="-68" y1="8" x2="-40" y2="32" stroke="url(#wireGrad)" stroke-width="1.1" stroke-linecap="round" opacity="0.58" />
+              </g>
+              <g class="brain-wire" style="--tx: 220px; --ty: 60px; --r: -48deg">
+                <line x1="68" y1="8" x2="40" y2="32" stroke="url(#wireGrad)" stroke-width="1.1" stroke-linecap="round" opacity="0.58" />
+              </g>
+              <g class="brain-wire" style="--tx: 0px; --ty: 40px; --r: 55deg">
+                <path fill="none" stroke="url(#wireGrad)" stroke-width="1.2" stroke-linecap="round" opacity="0.5" d="M -18,12 Q 0,28 18,12" />
+              </g>
+              <g class="brain-wire" style="--tx: -30px; --ty: -130px; --r: -12deg">
+                <path fill="none" stroke="url(#wireGrad)" stroke-width="1.15" stroke-linecap="round" opacity="0.52" d="M -14,-48 Q 0,-62 14,-48" />
+              </g>
+              <!-- Nós (pontos sinápticos) -->
+              <g class="brain-wire" style="--tx: -130px; --ty: -130px; --r: -20deg">
+                <circle cx="-48" cy="-38" r="3.2" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.9" />
+              </g>
+              <g class="brain-wire" style="--tx: 130px; --ty: -130px; --r: 20deg">
+                <circle cx="48" cy="-38" r="3.2" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.9" />
+              </g>
+              <g class="brain-wire" style="--tx: -190px; --ty: 20px; --r: 32deg">
+                <circle cx="-58" cy="6" r="2.6" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.75" />
+              </g>
+              <g class="brain-wire" style="--tx: 190px; --ty: 20px; --r: -32deg">
+                <circle cx="58" cy="6" r="2.6" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.75" />
+              </g>
+              <g class="brain-wire" style="--tx: -80px; --ty: 170px; --r: 25deg">
+                <circle cx="-28" cy="52" r="2.5" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.7" />
+              </g>
+              <g class="brain-wire" style="--tx: 80px; --ty: 170px; --r: -25deg">
+                <circle cx="28" cy="52" r="2.5" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.7" />
+              </g>
+              <g class="brain-wire" style="--tx: -60px; --ty: -170px; --r: -18deg">
+                <circle cx="-22" cy="-58" r="2.4" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.7" />
+              </g>
+              <g class="brain-wire" style="--tx: 60px; --ty: -170px; --r: 18deg">
+                <circle cx="22" cy="-58" r="2.4" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.7" />
+              </g>
+              <g class="brain-wire" style="--tx: 0px; --ty: -60px; --r: 0deg">
+                <circle cx="0" cy="-22" r="2.8" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.85" />
+              </g>
+              <g class="brain-wire" style="--tx: -100px; --ty: 40px; --r: 22deg">
+                <circle cx="-36" cy="22" r="2.3" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.65" />
+              </g>
+              <g class="brain-wire" style="--tx: 100px; --ty: 40px; --r: -22deg">
+                <circle cx="36" cy="22" r="2.3" fill="url(#nodeGlow)" stroke="url(#wireGrad)" stroke-width="0.65" />
+              </g>
+            </g>
+          </g>
+        </svg>
+        <p class="brain-title">Inteligência que se reconstrói na gestão.</p>
+        <p class="brain-hint">Desça a página — a rede neural se desmonta e revela o layout.</p>
+      </div>
+    </div>
+
+    <main id="conteudo" class="page-main">
+      <section class="hero-neural section-shell" id="top">
+        <div class="hero-neural-copy" data-reveal>
+          <p class="eyebrow"><span></span>Camada de inteligência para escolas de alta performance</p>
+          <h1>Transforme seu ERP educacional em uma central de decisão executiva.</h1>
+          <p class="hero-text">
+            O CortexEdu conecta dados acadêmicos, financeiros e comportamentais para antecipar
+            riscos, reduzir evasão e dar clareza estratégica à gestão da sua instituição.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contato">Agendar demonstração executiva</a>
+            <a class="btn btn-secondary" href="#metodo">Conhecer método</a>
+          </div>
+          <div class="hero-metrics" aria-label="Indicadores de valor">
+            <div><strong data-counter="360">0</strong><span>visão institucional</span></div>
+            <div><strong data-counter="4">0</strong><span>camadas analíticas</span></div>
+            <div><strong data-counter="24">0</strong><span>sinais monitorados</span></div>
+          </div>
+        </div>
+        <div class="hero-neural-visual" data-reveal>
+          <div class="dash-neural" data-neural-frame data-frame-radius="28">
+            <div class="dash-top"><span></span><span></span><span></span><p>Risk Intelligence OS</p></div>
+            <div class="dash-grid">
+              <article class="cell-risk">
+                <p>Score de evasão</p><strong>82%</strong><span>risco alto detectado antes da saída</span>
+              </article>
+              <article class="cell-chart">
+                <div><span>Engajamento acadêmico</span><strong>+18%</strong></div>
+                <div class="bars" aria-hidden="true">
+                  <span style="height: 42%"></span><span style="height: 66%"></span><span style="height: 55%"></span>
+                  <span style="height: 80%"></span><span style="height: 72%"></span><span style="height: 92%"></span>
+                </div>
+              </article>
+              <article class="cell-sig"><span class="dot"></span>Integração Totvs RM ativa</article>
+              <article class="cell-mini"><small>Correlação financeiro-acadêmica</small><strong>0.74</strong></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="challenge-neural section-shell" id="desafio">
+        <div class="bento-head" data-reveal>
+          <p class="eyebrow"><span></span>O desafio da gestão contemporânea</p>
+          <h2>Escolas de excelência não podem ser administradas por planilhas atrasadas.</h2>
+          <p>
+            Quando os dados ficam espalhados, a instituição perde velocidade, previsibilidade e
+            capacidade de agir antes que o problema apareça no caixa ou na rematrícula.
+          </p>
+        </div>
+        <div class="bento-grid">
+          <article class="bento-card b-a" data-reveal data-neural-frame data-frame-radius="20"><span class="num">01</span><h3>Relatórios manuais e fragmentados</h3><p>Horas de trabalho administrativo consumidas na consolidação de planilhas que já nascem obsoletas.</p></article>
+          <article class="bento-card b-b" data-reveal data-neural-frame data-frame-radius="20"><span class="num">02</span><h3>Decisões baseadas em intuição</h3><p>A ausência de cruzamento de dados aumenta a margem de erro estratégico.</p></article>
+          <article class="bento-card b-c" data-reveal data-neural-frame data-frame-radius="20"><span class="num">03</span><h3>Invisibilidade da evasão</h3><p>O risco de saída do aluno costuma ser percebido quando o processo já está avançado.</p></article>
+          <article class="bento-card b-d" data-reveal data-neural-frame data-frame-radius="20"><span class="num">04</span><h3>Silos de informação</h3><p>Dados acadêmicos, financeiros e comportamentais isolados impedem uma visão institucional completa.</p></article>
+        </div>
+      </section>
+
+      <section class="arch-neural section-shell">
+        <div class="arch-strip" data-reveal data-neural-frame data-frame-radius="28">
+          <div class="arch-copy">
+            <p class="eyebrow"><span></span>Arquitetura de inteligência</p>
+            <h2>Não substituímos seu ERP. Nós o tornamos inteligente.</h2>
+            <p>
+              O CortexEdu atua como uma camada estratégica integrada ao sistema de gestão da sua
+              escola, como Totvs RM. Ele não registra dados: extrai conhecimento para a alta gestão.
+            </p>
+          </div>
+          <div class="arch-flow" aria-label="Fluxo de integração">
+            <span>ERP</span><i></i><span>CortexEdu</span><i></i><span>Decisão</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="method-neural section-shell" id="metodo">
+        <div class="method-rail" data-reveal>
+          <p class="eyebrow"><span></span>O diferencial estratégico</p>
+          <h2>Método Cortex de Inteligência Educacional.</h2>
+          <p>
+            Uma abordagem que vai além da visualização de dados, criada para antecipar cenários e
+            dar segurança para diretores, mantenedores e coordenações.
+          </p>
+        </div>
+        <div class="method-stairs">
+          <article class="stair-card s1" data-reveal data-neural-frame data-frame-radius="20"><span>01</span><h3>Análise multivariável</h3><p>Cruzamos dados acadêmicos, financeiros e comportamentais para identificar padrões complexos que relatórios isolados não mostram.</p></article>
+          <article class="stair-card s2" data-reveal data-neural-frame data-frame-radius="20"><span>02</span><h3>Score de risco acadêmico</h3><p>Algoritmos atribuem níveis de risco e orientam intervenções pedagógicas precisas.</p></article>
+          <article class="stair-card s3" data-reveal data-neural-frame data-frame-radius="20"><span>03</span><h3>Cruzamento financeiro estratégico</h3><p>Correlaciona inadimplência e desengajamento para antecipar riscos de evasão.</p></article>
+          <article class="stair-card s4" data-reveal data-neural-frame data-frame-radius="20"><span>04</span><h3>Visão longitudinal</h3><p>Revela a trajetória completa do aluno na instituição, expondo tendências invisíveis em análises pontuais.</p></article>
+        </div>
+      </section>
+
+      <section class="intel-neural section-shell" id="camadas">
+        <div class="intel-head" data-reveal>
+          <p class="eyebrow"><span></span>Camadas de inteligência</p>
+          <h2>Uma visão 360º da instituição, do aluno ao mantenedor.</h2>
+        </div>
+        <div class="layer-tabs" data-reveal>
+          <button class="active" type="button" data-layer="0">Acadêmica</button>
+          <button type="button" data-layer="1">Financeira</button>
+          <button type="button" data-layer="2">Executiva</button>
+        </div>
+        <div class="layer-showcase" data-reveal data-neural-frame data-frame-radius="28">
+          <article class="layer-panel active" data-layer-panel>
+            <div><p>Inteligência Acadêmica</p><h3>Desempenho, competências e desengajamento precoce no mesmo radar.</h3></div>
+            <ul>
+              <li>Análise de desempenho longitudinal</li>
+              <li>Mapeamento de competências e habilidades</li>
+              <li>Identificação de desengajamento precoce</li>
+              <li>Conselho de classe baseado em evidências</li>
+            </ul>
+          </article>
+          <article class="layer-panel" data-layer-panel>
+            <div><p>Inteligência Financeira Integrada</p><h3>Conecte comportamento acadêmico com saúde financeira.</h3></div>
+            <ul>
+              <li>Correlação acadêmico-financeira</li>
+              <li>Projeção de fluxo de caixa baseada em retenção</li>
+              <li>Análise de propensão à inadimplência</li>
+              <li>Gestão estratégica de bolsas e descontos</li>
+            </ul>
+          </article>
+          <article class="layer-panel" data-layer-panel>
+            <div><p>Inteligência Executiva</p><h3>KPIs institucionais prontos para decisões de diretoria.</h3></div>
+            <ul>
+              <li>Dashboard de visão institucional 360º</li>
+              <li>Indicadores de saúde da instituição</li>
+              <li>Relatórios estratégicos para mantenedores</li>
+              <li>Análise de ROI de projetos pedagógicos</li>
+            </ul>
+          </article>
+        </div>
+        <div class="insight-carousel" data-reveal data-neural-frame data-frame-radius="28" aria-label="Carrossel de insights estratégicos">
+          <div class="carousel-track">
+            <article class="insight-slide active"><span>Insight preditivo</span><h3>Aluno com queda de engajamento, atraso recorrente e histórico financeiro instável.</h3><p>O CortexEdu recomenda intervenção coordenada entre gestão pedagógica e financeiro.</p></article>
+            <article class="insight-slide"><span>Visão executiva</span><h3>Turma com tendência de queda no rendimento antes do fechamento do ciclo.</h3><p>Diretoria acompanha o indicador e prioriza ações com maior impacto institucional.</p></article>
+            <article class="insight-slide"><span>Retenção inteligente</span><h3>Famílias com maior propensão à evasão são priorizadas no plano de relacionamento.</h3><p>A escola passa a atuar por sinais, não por urgências.</p></article>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" data-carousel-prev aria-label="Insight anterior">←</button>
+            <div class="carousel-dots" aria-hidden="true"></div>
+            <button type="button" data-carousel-next aria-label="Próximo insight">→</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="journey-neural section-shell" id="jornada">
+        <div class="journey-split">
+          <div class="journey-intro" data-reveal>
+            <p class="eyebrow"><span></span>Jornada de transformação</p>
+            <h2>Projeto estratégico de inteligência educacional.</h2>
+            <p>Não entregamos apenas um software. Estruturamos uma consultoria tecnológica para elevar a maturidade analítica da sua instituição.</p>
+          </div>
+          <div class="journey-cards">
+            <article data-reveal data-neural-frame data-frame-radius="20"><span>1</span><h3>Diagnóstico institucional</h3><p>Análise profunda da estrutura de dados atual e identificação de gargalos informacionais.</p></article>
+            <article data-reveal data-neural-frame data-frame-radius="20"><span>2</span><h3>Mapeamento e integração</h3><p>Conexão segura com o ERP e mapeamento das variáveis críticas para a gestão.</p></article>
+            <article data-reveal data-neural-frame data-frame-radius="20"><span>3</span><h3>Parametrização personalizada</h3><p>Configuração dos algoritmos de risco e dashboards conforme a realidade da sua escola.</p></article>
+            <article data-reveal data-neural-frame data-frame-radius="20"><span>4</span><h3>Capacitação executiva</h3><p>Treinamento focado no uso estratégico da plataforma por diretores e coordenadores.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-neural section-shell" id="contato">
+        <div class="contact-neural-grid">
+          <div class="contact-copy" data-reveal>
+            <p class="eyebrow"><span></span>Acesso executivo</p>
+            <h2>Inicie seu projeto de inteligência educacional.</h2>
+            <p>
+              Nossos consultores estratégicos desenham como a camada Cortex pode elevar a gestão da sua
+              instituição com segurança, sigilo e integração nativa.
+            </p>
+            <div class="trust-carousel" aria-label="Diferenciais de confiança">
+              <article class="trust-slide active"><strong>Segurança e sigilo</strong><span>Conformidade com LGPD e protocolos robustos de proteção de dados.</span></article>
+              <article class="trust-slide"><strong>Integração nativa</strong><span>Conexão direta com Totvs RM sem migração complexa de dados.</span></article>
+              <article class="trust-slide"><strong>Consultoria estratégica</strong><span>Acompanhamento para transformar indicadores em decisões executivas.</span></article>
+            </div>
+          </div>
+          <form class="lead-form" data-reveal data-neural-frame data-frame-radius="28">
+            <label>Nome do executivo<input type="text" name="nome" placeholder="Seu nome" required /></label>
+            <label>E-mail institucional<input type="email" name="email" placeholder="voce@escola.com.br" required /></label>
+            <label>Cargo / Função
+              <select name="cargo" required>
+                <option value="">Selecione</option>
+                <option>Mantenedor / Proprietário</option>
+                <option>Diretor Geral</option>
+                <option>Diretor Financeiro</option>
+                <option>Diretor Acadêmico</option>
+                <option>Outros</option>
+              </select>
+            </label>
+            <label>Porte da instituição
+              <select name="porte" required>
+                <option value="">Selecione</option>
+                <option>Até 500 alunos</option>
+                <option>501 a 2.000 alunos</option>
+                <option>Acima de 2.000 alunos</option>
+              </select>
+            </label>
+            <button class="btn btn-primary" type="submit">Solicitar demonstração executiva</button>
+            <p class="form-note">Ao enviar, você concorda com nossa política de privacidade.</p>
+            <p class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#top" aria-label="CortexEdu"><span class="brand-mark">C</span><span>CortexEdu</span></a>
+      <p>Inteligência estratégica para gestão educacional.</p>
+      <a href="#contato">Agendar demonstração</a>
+    </footer>
+
+    <svg class="card-frame-overlay" aria-hidden="true" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#22d3ee" />
+          <stop offset="50%" stop-color="#a855f7" />
+          <stop offset="100%" stop-color="#f472b6" />
+        </linearGradient>
+        <filter id="frameGlow" x="-10%" y="-10%" width="120%" height="120%">
+          <feGaussianBlur stdDeviation="1.4" result="b" />
+          <feMerge>
+            <feMergeNode in="b" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+      </defs>
+    </svg>
+    <script src="script.js"></script>
+  </body>
+</html>
